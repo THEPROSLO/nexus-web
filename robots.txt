@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nexusroyale.com/sitemap.xml
